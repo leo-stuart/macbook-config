@@ -8,10 +8,14 @@ shell-integration-features = no-cursor,ssh-terminfo,ssh-env
 
 font-size = 16.0
 adjust-cell-height = 5%
-window-decoration = false
+# Keep the native window frame so macOS draws rounded corners, but hide the
+# title bar. (window-decoration = false gives a square, borderless window.)
+window-decoration = true
+macos-titlebar-style = hidden
 macos-option-as-alt = true
 
 background = #000000
+background-opacity = 0.85
 foreground = #ffffff
 bold-color = #ffffff
 minimum-contrast = 1

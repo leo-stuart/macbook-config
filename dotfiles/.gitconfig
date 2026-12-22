@@ -1,0 +1,10 @@
+[user]
+    name = leo-stuart
+    email = leostuart05@gmail.com
+
+# Repos under ~/Documents/purple use the Purple identity (see .gitconfig-purple).
+[includeIf "gitdir:~/Documents/purple/"]
+    path = ~/.gitconfig-purple
+
+[core]
+    excludesfile = ~/.gitignore_global

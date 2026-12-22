@@ -1,0 +1,17 @@
+# Private keys are NOT stored in this repo. Put them in ~/.ssh with chmod 600:
+#   ~/.ssh/id_ed25519_personal
+#   ~/.ssh/id_ed25519_purple
+
+# Personal GitHub: git@github.com-personal:<owner>/<repo>.git
+Host github.com-personal
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_personal
+    IdentitiesOnly yes
+
+# Purple GitHub: git@github.com-purple:<owner>/<repo>.git
+Host github.com-purple
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_purple
+    IdentitiesOnly yes

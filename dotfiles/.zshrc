@@ -240,7 +240,7 @@ alias t='eza --icons=always -T --no-symlinks'
 alias upgrade-nix='sudo determinate-nixd upgrade'
 
 _nix_darwin_config_dir="$HOME/.config/nix-darwin-config"
-_nix_darwin_flake_attr="MacBook-Pro-de-Henrique"
+_nix_darwin_flake_attr="MacBook-Pro-de-Leo"
 
 _nix_darwin_switch() {
   local config_dir="$1"

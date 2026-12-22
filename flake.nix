@@ -21,7 +21,7 @@
       nixpkgs-stable,
     }:
     let
-      user = "henriquematias";
+      user = "leostuart";
       home = "/Users/${user}";
 
       configuration =
@@ -80,7 +80,7 @@
           system.primaryUser = user;
           users.users.${user} = {
             name = user;
-            home = /Users/henriquematias;
+            home = /Users/leostuart;
           };
 
           security.pam.services.sudo_local = {
@@ -125,9 +125,6 @@
             gnused
             hcp
             htop
-            # Active AeroSpace stack: AeroSpace itself is a Homebrew cask, while
-            # JankyBorders stays in Nix so its version is pinned by the flake.
-            jankyborders
             jq
             lazygit
             postgresql_18
@@ -183,6 +180,7 @@
               "aerospace"
               "betterdisplay"
               "dbeaver-community"
+              "ghostty"
               "raycast"
               "spaceman"
               "stats"
@@ -196,7 +194,7 @@
             };
           };
 
-          # Active window manager is AeroSpace. It starts JankyBorders from
+          # Active window manager is AeroSpace (Homebrew cask), configured in
           # config/aerospace/aerospace.toml.
           #
           # Legacy yabai/skhd stack: uncomment these three lines and the
@@ -473,7 +471,7 @@
               autohide-time-modifier = 0.4;
               launchanim = true;
               mru-spaces = false;
-              orientation = "bottom";
+              orientation = "left";
               show-recents = false;
               showAppExposeGestureEnabled = true;
               showMissionControlGestureEnabled = true;
@@ -527,7 +525,7 @@
     {
       # Build darwin flake using:
       # $ darwin-rebuild build --flake .#simple
-      darwinConfigurations."MacBook-Pro-de-Henrique" = nix-darwin.lib.darwinSystem {
+      darwinConfigurations."MacBook-Pro-de-Leo" = nix-darwin.lib.darwinSystem {
         modules = [
           configuration
           home-manager.darwinModules.home-manager

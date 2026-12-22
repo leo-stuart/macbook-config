@@ -12,6 +12,14 @@
   home.file.".zprofile".source = ./dotfiles/.zprofile;
   home.file.".zshrc".source = ./dotfiles/.zshrc;
 
+  # Git identities: personal by default, Purple under ~/Documents/purple/.
+  home.file.".gitconfig".source = ./dotfiles/.gitconfig;
+  home.file.".gitconfig-purple".source = ./dotfiles/.gitconfig-purple;
+  home.file.".gitignore_global".source = ./dotfiles/.gitignore_global;
+
+  # SSH host aliases only. Private keys stay out of the repo, in ~/.ssh.
+  home.file.".ssh/config".source = ./dotfiles/ssh/config;
+
   xdg.configFile = {
     # Active AeroSpace stack.
     "aerospace/aerospace.toml".source = ./config/aerospace/aerospace.toml;

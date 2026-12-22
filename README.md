@@ -9,8 +9,8 @@ Personal macOS configuration managed with [nix-darwin](https://github.com/nix-da
 
 This repository is currently tailored for:
 
-- User: `henriquematias`
-- Host configuration: `MacBook-Pro-de-Henrique`
+- User: `leostuart`
+- Host configuration: `MacBook-Pro-de-Leo`
 - Repository path: `~/.config/nix-darwin-config`
 
 Review those values in `flake.nix` before applying it on a different machine.
@@ -30,7 +30,7 @@ Review those values in `flake.nix` before applying it on a different machine.
 ## What It Manages
 
 - macOS defaults, Dock behavior, keyboard repeat settings, pointer settings, and launchd services.
-- Nix packages for CLI tools, development tools, shell tooling, JankyBorders, tmux, Starship, mise, and fonts.
+- Nix packages for CLI tools, development tools, shell tooling, tmux, Starship, mise, and fonts.
 - Homebrew casks for GUI applications that are better installed through Homebrew.
 - Home Manager links for selected dotfiles and selected `~/.config` files.
 - AeroSpace via Homebrew, with legacy yabai/skhd config kept commented for switching back.
@@ -78,7 +78,7 @@ After the first successful switch, future rebuilds can use:
 
 ```sh
 cd ~/.config/nix-darwin-config
-sudo darwin-rebuild switch --flake .#MacBook-Pro-de-Henrique
+sudo darwin-rebuild switch --flake .#MacBook-Pro-de-Leo
 ```
 
 ## After Rebuild
@@ -133,7 +133,7 @@ nix flake update
 Apply changes:
 
 ```sh
-sudo darwin-rebuild switch --flake ~/.config/nix-darwin-config#MacBook-Pro-de-Henrique
+sudo darwin-rebuild switch --flake ~/.config/nix-darwin-config#MacBook-Pro-de-Leo
 ```
 
 Commit the resulting configuration changes:
